@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional Portfolio of Pranshu Pal - Frontend Developer showcasing projects, skills, and experience.">
+    <meta name="keywords" content="Frontend Developer, Portfolio, Web Development, React, JavaScript">
+    <title>Portfolio - Pranshu Pal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
+    <!-- Font Awesome for Chatbot -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Menu Bar Icon (Visible by default) -->
+    <div class="menu-bar-icon" id="menuBarIcon">
+        <div class="icon-lines">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+
+    <!-- Sidebar/Menu (Hidden by default) -->
+    <div class="menu-overlay" id="menuOverlay"></div>
+    
+    <aside class="menu-sidebar" id="menuSidebar">
+        <div class="close-btn" id="closeMenuBtn">
+            <i class='bx bx-x'></i>
+        </div>
+        <div class="sidebar-content">
+            <div class="sidebar-header">
+                <h3>Pranshu Pal</h3>
+                <p>Frontend Developer</p>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="#home" class="nav-item">
+                    <i class='bx bx-home'></i>
+                    <span>Home</span>
+                </a>
+                <a href="#about" class="nav-item">
+                    <i class='bx bx-user'></i>
+                    <span>About</span>
+                </a>
+                <a href="#education" class="nav-item">
+                    <i class='bx bx-book'></i>
+                    <span>Education</span>
+                </a>
+                <a href="#skills" class="nav-item">
+                    <i class='bx bx-code-alt'></i>
+                    <span>Skills</span>
+                </a>
+                <a href="#projects" class="nav-item">
+                    <i class='bx bx-briefcase'></i>
+                    <span>Projects</span>
+                </a>
+                <a href="#contact" class="nav-item">
+                    <i class='bx bx-envelope'></i>
+                    <span>Contact</span>
+                </a>
+            </nav>
+            <div class="sidebar-footer">
+                <div class="social-icons">
+                    <a href="https://www.linkedin.com/in/pranshu-pal/" class="social-icon"><i class='bx bxl-linkedin'></i></a>
+                    <a href="https://github.com/palpranshu1" class="social-icon"><i class='bx bxl-github'></i></a>
+                    <a href="#" class="social-icon"><i class='bx bxl-instagram'></i></a>
+                    <a href="mailto:palpranshu913@gmail.com" class="social-icon"><i class='bx bxl-envelope'></i></a>
+                    <!-- <a href="#" class="social-icon"><i class='bx bxl-facebook'></i></a> -->
+                    
+                </div>
+                <p class="copyright">© 2024 Pranshu Pal</p>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Header -->
+    <header class="header">
+        <a href="#" class="logo">Pranshu Pal</a>
+        <nav class="navbar">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section class="home" id="home">
+        <div class="home-content">
+            <h1>Hi, I'm <span>Pranshu Pal</span></h1>
+            <div class="text-animate">
+                <h3>Full-Stack Developer</h3>
+            </div>
+            <p>Full-Stack Developer focused on creating scalable, responsive, and user-centric web applications with modern frontend and backend technologies. Bringing ideas to life through clean code and smart architecture.</p>
+            <div class="btn-box">
+                <a href="#projects" class="btn">View My Work</a>
+                <a href="#contact" class="btn">Contact me </a>
+            </div>
+        </div>
+        <div class="home-sci">
+            <a href="https://www.instagram.com/pranshu_pal111/" aria-label="Instagram"><i class='bx bxl-instagram'></i></a>
+            <a href="https://github.com/palpranshu1" aria-label="GitHub"><i class='bx bxl-github'></i></a>
+            <!-- <a href="#" aria-label="Facebook"><i class='bx bxl-facebook'></i></a> -->
+            <a href="https://www.linkedin.com/in/pranshu-pal/" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+        </div>
+        <div class="imgs">
+            <img src="img.jpg" alt="Profile Picture of Pranshu Pal">
+        </div>
+        <div class="home-imgHover"></div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <h2 class="heading">About <span>Me</span></h2>
+        <div class="about-img">
+            <img src="img.jpg" alt="About Pranshu Pal" loading="lazy">
+        </div>
+        <div class="about-content">
+            <h3>Full-Stack Developer & Problem Solver</h3>
+            <p>I am a results-driven Full-Stack Developer specializing in building scalable, high-performance web applications.
+I craft intuitive and responsive user interfaces using React, JavaScript, HTML, and modern CSS.
+On the backend, I design secure APIs and manage databases to ensure seamless system integration.
+I focus on clean architecture, optimized performance, and maintainable code practices.
+Continuously learning and adapting to emerging technologies in modern web development.
+Passionate about transforming complex ideas into reliable, real-world digital solutions.</p>
+            <hr>
+            <p>Email - palpranshu913@gmail.com
+            <br>Phone no. - +91 9084895201
+            </p>
+            <div class="about-buttons-container">
+                <a href="#contact" class="btn connect-btn">Let's Connect</a>
+                <a href="https://drive.google.com/file/d/10chh1zHUUa_FxGtj3yZTN3hPGa5m8SNK/view?usp=sharing" class="btn resume-btn" download>Download Resume</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="education" id="education">
+        <h2 class="heading">My <span>Journey</span></h2>
+        <div class="education-row">
+            <div class="education-column">
+                <h3 class="title">Education</h3>
+                <div class="education-box">
+                    <div class="education-content">
+                        <div class="content">
+                            <div class="year"><i class='bx bx-calendar-alt'></i>2020-2021</div>
+                            <h3>High School</h3>
+                            <p>Completed high school with a strong academic foundation in Mathematics and Science, developing logical reasoning, analytical thinking, and problem-solving skills essential for a technology-driven career.</p>
+                        </div>
+                    </div>
+                    <div class="education-content">
+                        <div class="content">
+                            <div class="year"><i class='bx bx-calendar-alt'></i>2022-2023</div>
+                            <h3>Intermediate</h3>
+                            <p>Pursued intermediate studies with a specialization in Physics, Chemistry, and Mathematics, strengthening quantitative and analytical abilities. During this period, developed a strong interest in computer systems and programming, which motivated the decision to pursue Computer Science as a career.</p>
+                        </div>
+                    </div>
+                     <div class="education-content">
+                        <div class="content">
+                            <div class="year"><i class='bx bx-calendar-alt'></i>2023-2027</div>
+                            <h3>Bachelor in Computer Science</h3>
+                            <p><b>B.Tech in Computer Science & Engineering<br>GLA University, Mathura</b><br>
+                            with a focus on software development, data structures and algorithms, databases, and artificial intelligence. Actively enhancing technical skills through hands-on projects, coding platforms, and certifications, with practical experience in Java, Python, web technologies, and machine learning.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- <div class="education-column">
+                <h3 class="title">Experience</h3>
+                <div class="education-box">
+                    <div class="education-content">
+                        <div class="content">
+                            <div class="year"><i class='bx bx-calendar-alt'></i>2022-Present</div>
+                            <h3>Frontend Developer - Tech Company</h3>
+                            <p>Developed responsive UIs using React and optimized performance by 30%.</p>
+                        </div>
+                    </div>
+                    <div class="education-content">
+                        <div class="content">
+                            <div class="year"><i class='bx bx-calendar-alt'></i>2021-2022</div>
+                            <h3>Intern - Web Agency</h3>
+                            <p>Built client websites and collaborated on team projects.</p>
+                        </div>
+                    </div>
+                    <div class="education-content">
+                        <div class="content">
+                            <div class="year"><i class='bx bx-calendar-alt'></i>2021-2022</div>
+                            <h3>Intern - Web Agency</h3>
+                            <p>Built client websites and collaborated on team projects.</p>
+                        </div>
+                    </div>
+                </div>
+            </div> -->
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <h2 class="heading">My <span>Skills</span></h2>
+        <div class="skills-grid">
+            <!-- Frontend Skills -->
+            <div class="skills-category">
+                <h3 class="skills-title">Frontend</h3>
+                <div class="skills-items">
+                    <div class="skill-item">
+                        <i class='bx bxl-react'></i>
+                        <span>ReactJS</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class='bx bxl-html5'></i>
+                        <span>HTML5</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class='bx bxl-css3'></i>
+                        <span>CSS3</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class='bx bxl-javascript'></i>
+                        <span>JavaScript</span>
+                    </div>
+                    <!-- <div class="skill-item">
+                        <i class='bx bxl-tailwind-css'></i>
+                        <span>TailwindCSS</span>
+                    </div> -->
+                    <div class="skill-item">
+                        <i class='bx bxl-bootstrap'></i>
+                        <span>Bootstrap</span>
+                    </div>
+                    <!-- <div class="skill-item">
+                        <i class='bx bxl-sass'></i>
+                        <span>Sass</span>
+                    </div> -->
+                </div>
+            </div>
+
+            <!-- Backend & Tools -->
+            <div class="skills-category">
+                <h3 class="skills-title">Backend & Tools</h3>
+                <div class="skills-items">
+                    <div class="skill-item">
+                        <i class='bx bxl-nodejs'></i>
+                        <span>NodeJS</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class='bx bx-server'></i>
+                        <span>ExpressJS</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class='bx bxl-python'></i>
+                        <span>Python</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class='bx bxl-java'></i>
+                        <span>Java</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class='bx bxl-mongodb'></i>
+                        <span>MongoDB</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class='bx bx-data'></i>
+                        <span>MySQL</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class='bx bxl-aws'></i>
+                        <span>AWS</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Development & Deployment -->
+            <div class="skills-category">
+                <h3 class="skills-title">Development & Deployment</h3>
+                <div class="skills-items">
+                    <div class="skill-item">
+                        <i class='bx bxl-github'></i>
+                        <span>GitHub</span>
+                    </div>
+                    <!-- <div class="skill-item">
+                        <i class='bx bxl-wordpress'></i>
+                        <span>WordPress</span>
+                    </div> -->
+                    <div class="skill-item">
+                        <i class='bx bxl-vercel'></i>
+                        <span>Vercel</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class='bx bxl-netlify'></i>
+                        <span>Netlify</span>
+                    </div>
+                    <div class="skill-item">
+                        <i class='bx bxl-git'></i>
+                        <span>Git</span>
+                    </div>
+                    <!-- <div class="skill-item"> 
+                        <i class='bx bx-terminal'></i>
+                        <span>CLI</span>
+                    </div> -->
+                    <div class="skill-item">
+                        <i class='bx bx-code-alt'></i>
+                        <span>VS Code</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <h2 class="heading">My <span>Projects</span></h2>
+        <div class="projects-container">
+            <div class="project-box">
+                <img src="1.png" alt="E-Commerce Website" loading="lazy">
+                <div class="project-info">
+                    <h4>Tic-Tac-Toe</h4>
+                    <p>A responsive Tic Tac Toe game built using HTML, CSS, and JavaScript. <hr>
+Features include real-time turn updates, win detection, draw handling, and restart functionality.</p>
+                    <div class="tech-stack">HTML , CSS , JavaScript</div>
+                    <div class="project-links">
+                        <a href="https://tic-tac-toe-six-vert-5584r8gmmt.vercel.app/" class="btn">Live</a>
+                        <a href="https://github.com/palpranshu1/tic_tac_toe" class="btn">GitHub</a>
+                    </div>
+                </div>
+            </div>
+            <div class="project-box">
+                <img src="2.png" alt="Task Management App" loading="lazy">
+                <div class="project-info">
+                    <h4>To-Do-List</h4>
+                    <p>A clean and user-friendly To-Do List Web App built using HTML, CSS, and JavaScript.
+                    This application helps users organize their daily tasks by allowing them to add, view, and delete tasks easily.
+                    The interface is responsive and designed to provide a smooth user experience.</p>
+                    <div class="tech-stack">HTML, CSS, JavaScript</div>
+                    <div class="project-links">
+                        <a href="https://to-do-list-sigma-taupe-65.vercel.app/" class="btn">Live</a>
+                        <a href="https://github.com/palpranshu1/To_Do_list" class="btn">GitHub</a>
+                    </div>
+                </div>
+            </div>
+            <div class="project-box">
+                <img src="3.png" alt="Portfolio Website" loading="lazy">
+                <div class="project-info">
+                    <h4>Rock Paper Scissors</h4>
+                    <p>This very site! A responsive rock-paper-scissors built with HTML, CSS, and JavaScript, showcasing skills and projects.</p>
+                    <div class="tech-stack">HTML, CSS, JavaScript</div>
+                    <div class="project-links">
+                        <a href="https://rock-paper-scissors-eight-weld.vercel.app/" class="btn">Live</a>
+                        <a href="https://github.com/palpranshu1/Rock_Paper_Scissors" class="btn">GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2 class="heading">Contact <span>Me</span></h2>
+        <form action="#" method="POST" id="contactForm">
+            <div class="input-box">
+                <div class="input-field">
+                    <input type="text" placeholder="Full Name" required>
+                    <span class="focus"></span>
+                </div>
+                <div class="input-field">
+                    <input type="email" placeholder="Email Address" required>
+                    <span class="focus"></span>
+                </div>
+            </div>
+            <div class="input-box">
+                <div class="input-field">
+                    <input type="number" placeholder="Mobile Number" required>
+                    <span class="focus"></span>
+                </div>
+                <div class="input-field">
+                    <input type="text" placeholder="Email Subject" required>
+                    <span class="focus"></span>
+                </div>
+            </div>
+            <div class="textarea-field">
+                <textarea name="message" cols="30" rows="10" placeholder="Your Message" required></textarea>
+                <span class="focus"></span>
+            </div>
+            <div class="btn-box btns">
+                <button type="submit" class="btn">Send Message</button>
+            </div>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-text">
+            <p>&copy; 2026 Pranshu Pal. All Rights Reserved. <hr>palpranshu913@gmail.com <hr> pranshu.pal_cs23@gla.ac.in <hr>Built with dedication, creativity, and a passion for software development.</p>
+        </div>
+        <div class="footer-iconTop">
+            <a href="#home" aria-label="Back to Top"><i class='bx bx-up-arrow-alt'></i></a>
+        </div>
+    </footer>
+
+    <!-- Chatbot Container -->
+    <div class="chatbot-container" id="chatbotContainer">
+        <!-- Chatbot Window -->
+        <div class="chatbot-window" id="chatbotWindow">
+            <!-- Chatbot Header -->
+            <div class="chatbot-header">
+                <h3><i class='bx bx-bot'></i> Portfolio Assistant</h3>
+                <button class="chatbot-close-btn" id="chatbotCloseBtn">
+                    <i class='bx bx-x'></i>
+                </button>
+            </div>
+            
+            <!-- Chatbot Body -->
+            <div class="chatbot-body" id="chatbotBody">
+                <!-- Messages will be added here -->
+            </div>
+            
+            <!-- Chatbot Footer -->
+            <div class="chatbot-footer">
+                <input type="text" class="chatbot-input" id="chatbotInput" placeholder="Type your question here...">
+                <button class="chatbot-send-btn" id="chatbotSendBtn">
+                    <i class='bx bx-send'></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Chatbot Toggle Button -->
+        <div class="chatbot-toggle-btn" id="chatbotToggleBtn">
+            <i class='bx bx-message-rounded-dots'></i>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
